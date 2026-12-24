@@ -16,6 +16,21 @@
             "name": "Render PostgreSQL",
             "database": "atlas_ai_xgsw",
             "username": "atlas_user"
+        },
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dcmcvk6q1p3s73csp840-a.oregon-postgres.render.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Render PostgreSQL",
+            "database": "atlas_ai_65d5",
+            "username": "atlas_user"
         }
     ]
 }

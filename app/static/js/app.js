@@ -1,5 +1,6 @@
 // Simple single-workspace UI. No login, tokens, or user accounts.
 const $=id=>document.getElementById(id);
+
 // Single-workspace conversation identifier, not an authentication token.
 let conversationId=sessionStorage.getItem('atlas_conversation_id')||crypto.randomUUID();
 sessionStorage.setItem('atlas_conversation_id',conversationId);

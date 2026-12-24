@@ -4,6 +4,7 @@ import json
 import boto3
 from dotenv import load_dotenv
 
+
 load_dotenv()
 
 client = boto3.client(

@@ -2,6 +2,7 @@ import uuid
 from app.db import connection
 from app.config import settings
 
+
 def history(tenant: str, conversation_id: uuid.UUID):
     with connection() as conn:
         rows = conn.execute("""SELECT role,content FROM (

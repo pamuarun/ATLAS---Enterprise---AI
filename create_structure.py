@@ -13,6 +13,7 @@ folders = [
     "docs",
 ]
 
+
 # Project files
 files = [
     # Root files

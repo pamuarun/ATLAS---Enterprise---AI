@@ -2,6 +2,7 @@
 
 .section-header{display:flex;align-items:start;justify-content:space-between;gap:14px;flex-wrap:wrap}.approval-card{border:1px solid #344d6c;background:#18263c;border-radius:14px;padding:18px;margin:14px 0}.approval-header{display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap}.approval-header strong{overflow-wrap:anywhere}.approval-status{font-size:12px;text-transform:capitalize;border-radius:20px;padding:5px 11px;background:#34435d}.approval-status.pending{background:#574526;color:#ffe6a2}.approval-status.approved{background:#164c3d;color:#adf5c9}.approval-status.rejected{background:#572b35;color:#ffc3c9}.approval-actions{display:flex;gap:12px;margin-top:12px}.approve-button{background:#256e59;color:white}.reject-button{background:#753443;color:white}button:disabled{opacity:.5;cursor:not-allowed}#approvalSummary{color:#b9e9df;margin:12px 0}
 
+
 /* Chat viewport: keep the composer visible and scroll messages internally. */
 #chatView {
   height: min(780px, calc(100dvh - 175px));

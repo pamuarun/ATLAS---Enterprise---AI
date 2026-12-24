@@ -9,6 +9,7 @@ from app.config import settings
 log = logging.getLogger(__name__)
 
 
+
 @lru_cache(maxsize=1)
 def index():
     """Return an initialized Pinecone index. Safe for repeated requests in one process."""

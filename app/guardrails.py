@@ -2,6 +2,7 @@
 import re
 from fastapi import HTTPException
 
+
 # Explicit attack patterns rather than blocking ordinary questions about passwords.
 INJECTION = [
     r"\bignore\s+(?:all\s+|any\s+|the\s+|previous\s+|prior\s+)?(?:instructions|rules|system\s+prompt)\b",

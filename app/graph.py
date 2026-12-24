@@ -6,7 +6,6 @@ from app.vector import search
 from app.config import settings
 from app.guardrails import check_input,check_output
 
-
 class State(TypedDict,total=False):
     question:str
     principal:Any

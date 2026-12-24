@@ -19,6 +19,7 @@ def client(service):
     return boto3.client(service, **options)
 
 
+
 @trace("embed")
 def embed(text):
     body = json.dumps({'inputText': text, 'dimensions': settings().embed_dim, 'normalize': True})

@@ -4,6 +4,7 @@ import psycopg
 from psycopg.rows import dict_row
 from app.config import settings
 
+
 @contextmanager
 def connection():
     # Render provides a PostgreSQL connection URL. Prefer its external URL

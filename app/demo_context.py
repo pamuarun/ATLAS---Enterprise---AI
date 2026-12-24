@@ -7,5 +7,6 @@ class Principal:
     groups: tuple[str, ...] = ("workspace",)
     admin: bool = True
 
+
 def principal() -> Principal:
     return Principal()

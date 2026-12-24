@@ -3,6 +3,7 @@ import os
 import logging
 from functools import wraps
 
+
 log = logging.getLogger(__name__)
 
 def initialize():
